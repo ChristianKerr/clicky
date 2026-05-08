@@ -1,0 +1,12 @@
+{
+  "name": "clicky-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for Clicky — forwards chat requests to OpenRouter",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

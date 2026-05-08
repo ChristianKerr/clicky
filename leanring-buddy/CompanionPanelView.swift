@@ -607,8 +607,8 @@ struct CompanionPanelView: View {
             Spacer()
 
             HStack(spacing: 0) {
-                modelOptionButton(label: "Sonnet", modelID: "claude-sonnet-4-6")
-                modelOptionButton(label: "Opus", modelID: "claude-opus-4-6")
+                modelOptionButton(label: "Gemini", modelID: "google/gemini-2.0-flash-exp:free")
+                modelOptionButton(label: "Llama", modelID: "meta-llama/llama-4-scout:free")
             }
             .background(
                 RoundedRectangle(cornerRadius: 6, style: .continuous)
